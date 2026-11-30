@@ -26,7 +26,13 @@ Per Sections 3.2 and 5.3, functional backend, database, API and AI work must not
 - No external APIs or model integrations in this preliminary prototype.
 
 ## Run
-Open index.html in a modern browser once the homepage commit is available. No installation or secrets required.
+Open index.html in a modern browser, or deploy the repository as a static website. No build command, package installation or secrets are required.
+
+## Screens and interactions
+Home, Cycle, AI Guide (preset English/Bangla/Banglish questions), Health hub, Medical reports with sample values and four-report timeline, general assessment, PCOS, care navigation, nutrition, wellness and Profile. All controls are mock interactions using fixed sample content. There is no real processing or data collection.
+
+## Verification
+Static source link and file checks have been performed. Live browser/mobile checks, independent Bangla proofreading, screenshots and public deployment are pending.
 
 ## License
 MIT; see LICENSE.
